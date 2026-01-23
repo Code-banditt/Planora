@@ -1,0 +1,14 @@
+[33ma80e844[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mrestore-full[m[33m, [m[1;32mrestore-design[m[33m, [m[1;32mbroken-backup[m[33m)[m HEAD@{0}: checkout: moving from restore-full to master
+[33ma80e844[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mrestore-full[m[33m, [m[1;32mrestore-design[m[33m, [m[1;32mbroken-backup[m[33m)[m HEAD@{1}: checkout: moving from broken-backup to restore-full
+[33ma80e844[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mrestore-full[m[33m, [m[1;32mrestore-design[m[33m, [m[1;32mbroken-backup[m[33m)[m HEAD@{2}: checkout: moving from restore-design to broken-backup
+[33ma80e844[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mrestore-full[m[33m, [m[1;32mrestore-design[m[33m, [m[1;32mbroken-backup[m[33m)[m HEAD@{3}: checkout: moving from safety-backup to restore-design
+[33ma6000cd[m[33m ([m[1;32msafety-backup[m[33m)[m HEAD@{4}: checkout: moving from a6000cdbd9cf5d637751d2292d080c5db856f32a to safety-backup
+[33ma6000cd[m[33m ([m[1;32msafety-backup[m[33m)[m HEAD@{5}: commit: Restore project from a80e844
+[33ma80e844[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mrestore-full[m[33m, [m[1;32mrestore-design[m[33m, [m[1;32mbroken-backup[m[33m)[m HEAD@{6}: checkout: moving from 4a76f2c711f473464b4ea2b510548c38256af102 to a80e844
+[33m4a76f2c[m[33m ([m[1;31morigin/master[m[33m)[m HEAD@{7}: checkout: moving from master to 4a76f2c
+[33m4a76f2c[m[33m ([m[1;31morigin/master[m[33m)[m HEAD@{8}: commit: update: <short description of what you changed>
+[33ma80e844[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mrestore-full[m[33m, [m[1;32mrestore-design[m[33m, [m[1;32mbroken-backup[m[33m)[m HEAD@{9}: commit: Enhance appointment modals and fix mobile responsiveness
+[33md3ff7b1[m HEAD@{10}: commit: Added Planora logo and updated header navigation
+[33m35e0085[m HEAD@{11}: commit: Add full Planora project source code
+[33mf7c368f[m HEAD@{12}: Branch: renamed refs/heads/master to refs/heads/master
+[33mf7c368f[m HEAD@{14}: commit (initial): Initial commit from Create Next App
